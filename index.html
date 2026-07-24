@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HTML Demo Page – W3Schools Style</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="page">
+
+    <h1>Welcome to My HTML Demo Page</h1>
+    <p class="subhead">This page was built using HTML only — the fundamentals I learned from W3Schools, from headings all the way to responsive design.</p>
+
+    <section id="about">
+        <h2>About This Page</h2>
+        <p>This is a demo webpage built using pure HTML and a small amount of inline CSS. Every element you see here represents something taught in the W3Schools HTML course.</p>
+        <p><strong>HTML</strong> stands for HyperText Markup Language. It is the standard language for creating web pages. The old way was to style everything with inline attributes, but today we use CSS for styling.</p>
+        <p><strong>Did you know?</strong> The first web page went live on August 6, 1991. HTML has grown from just a few tags to over HTML 5 with hundreds of elements!</p>
+        <blockquote>
+            "HTML is the standard markup language for creating Web pages. HTML describes the structure of a Web page and consists of a series of elements."<br>
+            — <strong>W3Schools</strong>
+        </blockquote>
+        <p>Below you can find a class schedule, a contact form, and more — all built using the HTML concepts from the W3Schools tutorial.</p>
+    </section>
+
+    <h2>Image Section</h2>
+    <figure>
+        <img src="https://picsum.photos/id/104/900/450" alt="Scenic mountain lake" class="responsive-img">
+        <figcaption>Fig 1: A scenic view used to demonstrate responsive images.</figcaption>
+    </figure>
+
+    <h2>HTML Topics Covered</h2>
+    <div class="topics-wrapper">
+        <div>
+            <h3>Ordered & Unordered Lists</h3>
+            <ol>
+                <li>Tables</li>
+                <li>Ordered Lists</li>
+                <li>Unordered Lists</li>
+                <li>Description Lists</li>
+                <li>Block & Inline</li>
+                <li>Div & Span</li>
+            </ol>
+        </div>
+        <div>
+            <h3>Advanced HTML</h3>
+            <ul>
+                <li>Forms (Input, textarea, select, button)</li>
+                <li>Iframes (Embed external pages)</li>
+                <li>Responsive Viewport, media queries</li>
+                <li>Semantic: header, nav, main, footer</li>
+            </ul>
+        </div>
+        <div>
+            <h3>Description List Example</h3>
+            <dl>
+                <dt><strong>HTML</strong></dt>
+                <dd>Structure & content of web pages</dd>
+                <dt><strong>CSS</strong></dt>
+                <dd>Styling & layout</dd>
+                <dt><strong>JavaScript</strong></dt>
+                <dd>Interactivity & dynamic behavior</dd>
+            </dl>
+        </div>
+    </div>
+
+    <h2>Text Formatting Demo</h2>
+    <div class="format-demo">
+        <p>
+            <b>Bold text</b> using &lt;b&gt; and <strong>Strong text</strong> using &lt;strong&gt;<br>
+            <i>Italic text</i> using &lt;i&gt; and <em>Emphasized text</em> using &lt;em&gt;<br>
+            <small>This is small text</small> and <span class="normal-text">this is normal.</span><br>
+            H<sub>2</sub>O uses subscript &nbsp;&nbsp;|&nbsp;&nbsp; E = mc<sup>2</sup> uses superscript<br>
+            <code>console.log("Hello!")</code> - inline code using &lt;code&gt;<br>
+            This text is <mark>highlighted using the &lt;mark&gt; tag</mark><br>
+            <del>Deleted text</del> and <ins>Inserted text</ins> - for edits
+        </p>
+    </div>
+
+    <h2>Class Schedule</h2>
+    <p>This table demonstrates HTML tables with headers, borders, padding, and row spanning.</p>
+    <table class="schedule-table">
+        <thead>
+            <tr><th>Day</th><th>Time</th><th>Topic</th><th>Status</th></tr>
+        </thead>
+        <tbody>
+            <tr><td>Sunday</td><td>10:00 AM</td><td>HTML Basics &amp; Elements</td><td>☑ Done</td></tr>
+            <tr><td>Monday</td><td>10:00 AM</td><td>Headings, Paragraphs, Styles</td><td>☑ Done</td></tr>
+            <tr><td>Tuesday</td><td>10:00 AM</td><td>Links, Images &amp; Tables</td><td>☑ Done</td></tr>
+            <tr><td>Wednesday</td><td>10:00 AM</td><td>Lists, Div, Classes &amp; IDs</td><td>☑ Done</td></tr>
+            <tr><td>Thursday</td><td>10:00 AM</td><td>Forms &amp; Input Types</td><td>🟡 In Progress</td></tr>
+            <tr><td>Friday</td><td>10:00 AM</td><td>Layout &amp; Responsive Design</td><td>⏳ Upcoming</td></tr>
+            <tr class="total-row"><td colspan="4">Total Classes 6</td></tr>
+        </tbody>
+    </table>
+
+    <h2>Why Learn HTML?</h2>
+    <div class="cards">
+        <div class="card">
+            <h3>Foundation</h3>
+            <p>HTML is the backbone of every website. Without HTML, there is no web page. It is the very first skill every web developer must master.</p>
+        </div>
+        <div class="card">
+            <h3>Easy to Learn</h3>
+            <p>HTML uses simple tags that are easy to understand. Within a few hours, you can build your first working web page from scratch.</p>
+        </div>
+        <div class="card">
+            <h3>Career Ready</h3>
+            <p>Knowing HTML opens the door to CSS, JavaScript, and full web development. It is the starting point for every front-end developer career.</p>
+        </div>
+    </div>
+    <p class="resize-note">Resize the browser window - on small screens these three columns will stack vertically.</p>
+
+    <h2>Embedded Content (Iframe)</h2>
+    <div class="iframe-container">
+        <p>Below is an embedded webpage using the &lt;iframe&gt; tag:</p>
+        <iframe src="https://www.w3schools.com" title="W3Schools" width="100%" height="350"></iframe>
+        <p class="iframe-caption">Embedded using: &lt;iframe src="https://www.w3schools.com"&gt;</p>
+    </div>
+
+    <h2>Links</h2>
+    <div class="link-list">
+        <a href="https://www.w3schools.com/html/" target="_blank">HTML Tutorial on W3Schools</a>
+        <a href="https://www.w3schools.com/css/" target="_blank">CSS Tutorial on W3Schools</a>
+        <a href="#about">Back to the About section (bookmark link)</a>
+    </div>
+
+    <h2>Contact Form</h2>
+    <p>This form demonstrates various HTML input types: text, email, select, radio, checkbox, and textarea.</p>
+    <div class="form-wrapper">
+        <form id="contactForm" action="#" method="post">
+            <div class="form-row">
+                <label>Full Name:</label>
+                <input type="text" name="fullname" placeholder="e.g. Rahim Uddin" required>
+            </div>
+            <div class="form-row">
+                <label>Email Address:</label>
+                <input type="email" name="email" placeholder="e.g. rahim@email.com" required>
+            </div>
+            <div class="form-row">
+                <label>Subject:</label>
+                <select name="subject">
+                    <option disabled selected>- Select a subject -</option>
+                    <option>General Inquiry</option>
+                    <option>Technical Support</option>
+                    <option>Course Feedback</option>
+                </select>
+            </div>
+            <div class="form-row">
+                <label>Experience Level</label>
+                <div class="radio-group">
+                    <label><input type="radio" name="exp" value="beginner"> Beginner</label>
+                    <label><input type="radio" name="exp" value="intermediate"> Intermediate</label>
+                    <label><input type="radio" name="exp" value="advanced"> Advanced</label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label>Subscribe to newsletter</label>
+                <div class="checkbox-group">
+                    <label><input type="checkbox" name="newsletter"> Subscribe to newsletter</label>
+                </div>
+            </div>
+            <div class="form-row">
+                <label>Message:</label>
+                <textarea rows="4" name="message" placeholder="Type your message here..."></textarea>
+            </div>
+            <div class="form-actions">
+                <button type="submit">Send Message</button>
+            </div>
+        </form>
+    </div>
+
+    <footer>
+        <p>HTML Mastery Demo — Based on W3Schools curriculum. All core HTML elements included.</p>
+        <p>© 2025 | Built with HTML5 & external CSS</p>
+    </footer>
+</div>
+
+<script>
+    const form = document.getElementById('contactForm');
+    if (form) {
+        form.addEventListener('submit', function(e) {
+            e.preventDefault();
+            const name = form.querySelector('input[name="fullname"]').value.trim();
+            const email = form.querySelector('input[name="email"]').value.trim();
+            if (!name || !email) {
+                alert('❌ Please fill both name and email.');
+                return;
+            }
+            alert(`✨ Thanks ${name}! We'll contact you at ${email}.`);
+            form.reset();
+        });
+    }
+</script>
+</body>
+</html>
